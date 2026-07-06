@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudyFlow.API/StudyFlow.API.csproj" />
+  <Project Path="StudyFlow/StudyFlow.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
